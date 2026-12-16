@@ -1,0 +1,11 @@
+version: 1
+frontend:
+  phases:
+    build:
+      commands:
+        - mkdir -p dist
+        - cp -r index.html particle_animation.html assets css js dist/
+  artifacts:
+    baseDirectory: dist
+    files:
+      - '**/*'
